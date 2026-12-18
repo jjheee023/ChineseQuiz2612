@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>한자 해부 퀴즈 · 착! 붙는 중국어 단어장 </title>
+<title>한자 해부 퀴즈 · 착! 붙는 중국어 단어장 1-1~8-7</title>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=Noto+Serif+SC:wght@500;700&family=Noto+Sans+SC:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f6f2ea;--card:#fffdf8;--ink:#231f1a;--sub:#7b7266;--line:#e5ddd0;--acc:#b4441c;
@@ -205,6 +205,66 @@ button{touch-action:manipulation}
 #inapp{position:sticky;top:0;z-index:15;display:flex;gap:10px;align-items:center;justify-content:space-between;background:#231f1a;color:#fff;padding:10px 14px;font-size:13px;line-height:1.4}
 #inapp b{color:#ffd27a}
 #inapp button{flex:none;border:0;background:#ffd27a;color:#231f1a;font:inherit;font-weight:700;border-radius:9px;padding:8px 10px;cursor:pointer}
+.twbar{display:flex;flex-direction:column;gap:6px;margin-bottom:10px}
+.twrow{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.twsep{width:1px;height:20px;background:var(--line);margin:0 2px}
+.twbar .chip.on{background:var(--acc);border-color:var(--acc);color:#fff}
+.twtop{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--sub);margin-bottom:12px}
+.twsec b{color:var(--ink);font-weight:500}
+.twtgt{display:flex;flex-wrap:wrap;gap:2px 3px;align-items:flex-end;margin:4px 0 6px;cursor:default}
+.tu{display:inline-flex;flex-direction:column;align-items:center;border-radius:8px;padding:2px 3px 3px;min-width:30px;transition:background .15s}
+.tu[data-tu]{cursor:pointer}
+.tu .tpy{font-size:12px;line-height:16px;height:16px;white-space:nowrap;font-weight:500}
+.tu .tpy.hid{visibility:hidden}
+.tu .th{font-size:30px;line-height:1.2}
+.tu.p{min-width:14px}.tu.p .th{color:var(--sub)}
+.tu.na .th{opacity:.45}
+.tu.ok{background:#e3f3e8}.tu.ok .th{color:#1f7a45}
+.tu.bad{background:#fde4e1}.tu.bad .th{color:#c2361f}
+.tu.tone{background:#fff1d6}.tu.tone .th{color:#b06f00}
+.twdone .tu .th{color:inherit}
+.twko{font-size:14px;color:var(--sub);margin:2px 0 10px}
+.twinw{display:flex;gap:8px;align-items:center}
+#twin{flex:1;min-width:0;font:inherit;font-size:20px;padding:12px 14px;border:2px solid var(--line);border-radius:12px;background:#fff;color:var(--ink);font-family:"Noto Sans SC","Noto Sans KR",sans-serif}
+#twin:focus{outline:none;border-color:var(--acc)}
+#twin[readonly]{background:#f3eee6}
+.twlive{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:12.5px;color:var(--sub);margin:7px 0 10px;min-height:20px}
+.twmode{background:#efe6d8;border-radius:999px;padding:2px 9px;color:var(--ink);font-weight:500}
+.twmode.hz{background:#e6f3ea;color:var(--m)}.twmode.py{background:#e7eefb;color:var(--s)}.twmode.none{background:#fde4e1;color:#c2361f}
+.twbtns{display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.twbtns .btn{margin-left:auto}
+.twscore{display:flex;gap:14px;align-items:center;margin-bottom:8px}
+.twbig{font-size:34px;font-weight:700;min-width:84px}
+.twbig.g{color:#1f7a45}.twbig.y{color:#b06f00}.twbig.r{color:#c2361f}
+.twwrong{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.twwrong>span{border-radius:8px;padding:3px 8px;font-size:14px}
+.twwrong .bad{background:#fde4e1}.twwrong .tone{background:#fff1d6}
+.twwrong i{font-style:normal;font-size:11px;color:#b06f00}
+.twans{display:flex;gap:10px;align-items:flex-start;margin:10px 0;padding-top:10px;border-top:1px dashed var(--line)}
+.twae{font-size:20px}
+.twstat{margin-top:12px}
+.twstat .lbl{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.twstat .chip.sm{padding:3px 9px;font-size:12px;margin-left:auto}
+.twsg{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:8px}
+.tws{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;background:#f6f1e8;border-radius:12px;padding:10px;text-align:center}
+.twsl{grid-column:1/-1;text-align:left;font-size:12.5px;font-weight:700;color:var(--sub)}
+.tws b{display:block;font-size:17px}.tws span{font-size:11px;color:var(--sub)}
+.twse{grid-column:1/-1;font-size:12.5px;color:var(--sub);text-align:left}
+.bex .tw{font-size:13px;background:#e9eef9}
+@media(max-width:640px){
+  .tabs{grid-template-columns:repeat(4,1fr)}
+  .tab{font-size:12px;padding:8px 1px}
+  .twrow{flex-wrap:nowrap;overflow-x:auto;margin:0 -12px;padding:0 12px 2px;scrollbar-width:none}
+  .twrow::-webkit-scrollbar{display:none}
+  .twsep{flex:none}
+  .tu{min-width:26px;padding:2px 2px 3px}
+  .tu .th{font-size:25px}
+  .tu .tpy{font-size:11px}
+  #twin{font-size:18px;padding:11px 12px}
+  .twsg{grid-template-columns:1fr}
+  .twbtns .btn{flex:1 1 100%;order:-1;margin:0 0 4px}
+}
+.twbtns .btn{flex:0 0 auto;background:var(--acc);border-color:var(--acc);color:#fff;padding:10px 18px}
 </style>
 </head>
 <body>
@@ -219,8 +279,9 @@ button{touch-action:manipulation}
     <button class="tab" data-t="cards">② 해부 카드</button>
     <button class="tab" data-t="sent">③ 예문 퀴즈</button>
     <button class="tab" data-t="book">④ 단어장</button>
-    <button class="tab" data-t="rads">⑤ 부수 사전</button>
-    <button class="tab" data-t="note">⑥ 오답 노트 <span class="nb" id="nbadge">0</span></button>
+    <button class="tab" data-t="type">⑤ 따라 쓰기</button>
+    <button class="tab" data-t="rads">⑥ 부수 사전</button>
+    <button class="tab" data-t="note">⑦ 오답 노트 <span class="nb" id="nbadge">0</span></button>
   </div>
 </header>
 <main>
@@ -230,6 +291,7 @@ button{touch-action:manipulation}
   <section class="panel" id="p-note"></section>
   <section class="panel" id="p-sent"></section>
   <section class="panel" id="p-book"></section>
+  <section class="panel" id="p-type"></section>
 </main>
 <div class="modal" id="modal"><div class="card" id="mbody"></div></div>
 <script>
@@ -390,7 +452,7 @@ function drawRads(){
   el.innerHTML=`<p class="lead">이번 범위에서 두 번 이상 나온 '뜻 조각'이에요. 부수 하나를 알면 여러 글자의 뜻이 한꺼번에 잡혀요. 글자를 누르면 해부도가 열려요.</p><div class="radgrid">${list.map(r=>{const m=Object.entries(r.ms).sort((a,b)=>b[1]-a[1])[0][0];return `<div class="rad"><div class="head"><div class="g zh">${r.g}</div><div><div class="t">${esc(m)}</div><div class="n">${r.cs.length}자</div></div></div><div class="cs">${r.cs.map(c=>`<button data-open="${c}" title="${esc(BY[c].h)}">${c}</button>`).join('')}</div></div>`;}).join('')}</div>`;
 }
 
-const QT={build:'조각 합치기',rad:'부수 뜻',hun:'뜻·음',blank:'단어 빈칸',sent:'예문 빈칸'};
+const QT={build:'조각 합치기',rad:'부수 뜻',hun:'뜻·음',blank:'단어 빈칸',sent:'예문 빈칸',type:'따라 쓰기'};
 let noteSort='n';
 function drawNote(){
   const el=document.getElementById('p-note');
@@ -482,15 +544,222 @@ function drawBook(){
       <div class="bmain"><div class="bline"><span class="bh zs" data-word="${esc(x.h)}" title="눌러서 한자 풀이">${bhide.py?esc(x.h):hzC(x.h,x.s,'')}${x.d?'<span style="font-size:.6em;color:var(--sub)">(儿)</span>':''}</span><button class="spk" data-say="${esc(x.h)}" title="단어 듣기">🔊</button>
         <span class="bp ${bhide.py?'cover':''}"><span class="ci">${pyC(x.s)}</span></span>
         <span class="bm ${bhide.m?'cover':''}"><span class="ci">${esc(x.m)}</span></span></div>
-        <div class="bexs ${bhide.ex?'hide':''}">${exs(x).map((ex,i)=>`<div class="bex"><button class="spk sm" data-say="${esc(ex.e)}" title="예문 듣기">🔊</button><div><span class="zs">${esc(ex.e).split(x.h).join(`<b>${x.h}</b>`)}</span><div class="bpy ${bhide.py?'cover':''}"><span class="ci">${sentPy(x,true,ex)}</span></div><span class="bek ${bhide.m?'cover':''}"><span class="ci">${esc(ex.ek)}</span></span></div></div>`).join('')}</div></div>
+        <div class="bexs ${bhide.ex?'hide':''}">${exs(x).map((ex,i)=>`<div class="bex"><button class="spk sm" data-say="${esc(ex.e)}" title="예문 듣기">🔊</button><button class="spk sm tw" data-twk="${esc(x.h)}|${i}" title="이 예문 따라 쓰기">✍️</button><div><span class="zs">${esc(ex.e).split(x.h).join(`<b>${x.h}</b>`)}</span><div class="bpy ${bhide.py?'cover':''}"><span class="ci">${sentPy(x,true,ex)}</span></div><span class="bek ${bhide.m?'cover':''}"><span class="ci">${esc(ex.ek)}</span></span></div></div>`).join('')}</div></div>
     </div>`;
   });
-  h+='</div><p class="kbd">줄을 누르면 발음 · 한자를 누르면 글자 풀이 · 가린 부분은 눌러서 잠깐 보기</p>';
+  h+='</div><p class="kbd">줄을 누르면 발음 · 한자를 누르면 글자 풀이 · 가린 부분은 눌러서 잠깐 보기 · ✍️ 예문 따라 쓰기</p>';
   el.innerHTML=h;
   el.querySelectorAll('[data-bh]').forEach(b=>b.onclick=()=>{const y=window.scrollY; bhide[b.dataset.bh]=!bhide[b.dataset.bh];drawBook(); window.scrollTo(0,y);});
   el.querySelectorAll('.cover').forEach(c=>c.addEventListener('click',e=>{e.stopPropagation(); c.classList.toggle('peek');}));
+  el.querySelectorAll('[data-twk]').forEach(b=>b.addEventListener('click',e=>{e.stopPropagation(); openTypeAt(b.dataset.twk);}));
 }
-function refresh(){if(tab==='book'){drawBook();return;} if(tab==='quiz')startQuiz(); else if(tab==='cards')startCards(); else if(tab==='rads') drawRads(); else if(tab==='sent') startSent(); else drawNote();}
+// ===== 따라 쓰기 =====
+const HZRE=/[\u3400-\u9fff]/;
+const PUNN={',':'，','.':'。','?':'？','!':'！',':':'：',';':'；','~':'～','(':'（',')':'）'};
+const ISPUN=c=>/[，。？！：；、…～·“”"'‘’（）()《》—,.?!:;~]/.test(c);
+const nP=c=>PUNN[c]||c;
+let TWS={order:'seq',view:'see',hint:false,ko:true,punc:false,len:'all'};
+try{Object.assign(TWS,JSON.parse(localStorage.getItem('tw_set')||'{}'));}catch(e){}
+let TWLOG=[]; try{TWLOG=JSON.parse(localStorage.getItem('tw_log')||'[]');}catch(e){}
+let TWDONE={}; try{TWDONE=JSON.parse(localStorage.getItem('tw_done')||'{}');}catch(e){}
+function twSave(){try{localStorage.setItem('tw_set',JSON.stringify(TWS));localStorage.setItem('tw_log',JSON.stringify(TWLOG.slice(-600)));localStorage.setItem('tw_done',JSON.stringify(TWDONE));}catch(e){}}
+
+// 문장 → 글자 단위(한자+병음) 목록
+function twUnits(ex){
+  const sy=ex.pt.filter(t=>t[1]>=0); const chars=[...ex.e]; const U=[]; let k=0;
+  for(let i=0;i<chars.length;i++){const c=chars[i];
+    if(HZRE.test(c)){
+      if(c==='儿'&&U.length&&U[U.length-1].k==='h'&&U[U.length-1].er){U[U.length-1].h+='儿';U[U.length-1].er=false;continue;}
+      const s=sy[k++]||['',0]; const u={k:'h',h:c,py:s[0],t:s[1]};
+      if(chars[i+1]==='儿'&&/r$/i.test(s[0])&&!/^(e|é|ě|è|ē)r$/i.test(s[0])) u.er=true;
+      U.push(u);
+    } else if(/[A-Za-z0-9]/.test(c)){
+      const L=U[U.length-1]; if(L&&L.k==='l') L.h+=c; else U.push({k:'l',h:c,py:'',t:0});
+    } else if(ISPUN(c)) U.push({k:'p',h:c});
+  }
+  U.forEach(u=>{if(u.k==='l') u.py=u.h;});
+  return U;
+}
+// 병음 문자열 → [{c,t}] (성조 기호·숫자 정규화, v/u: → ü)
+function pyStream(s,withP){
+  s=s.normalize('NFD').toLowerCase(); const out=[]; const last=()=>out[out.length-1];
+  const TM={'\u0304':1,'\u0301':2,'\u030c':3,'\u0300':4};
+  for(let i=0;i<s.length;i++){const ch=s[i];
+    if(ch==='\u0308'){ if(last()&&last().c==='u') last().c='ü'; continue; }
+    if(TM[ch]){ if(last()&&!last().p) last().t=TM[ch]; continue; }
+    if(/[\u0300-\u036f]/.test(ch)) continue;
+    if(/[0-5]/.test(ch)){ if(last()&&!last().p) last().t=(ch==='5'||ch==='0')?0:+ch; continue; }
+    if(ch===':'&&last()&&last().c==='u'&&!/[a-z]/.test(s[i+1]||'x')&&/[nl]/.test((out[out.length-2]||{}).c||'')){ last().c='ü'; continue; }
+    if(ch==='v'){ out.push({c:'ü'}); continue; }
+    if(/[a-z]/.test(ch)){ out.push({c:ch}); continue; }
+    if(ch==='ü'){ out.push({c:'ü'}); continue; }
+    if(withP&&ISPUN(ch)) out.push({c:nP(ch),p:1});
+  }
+  return out;
+}
+function lcsMap(a,b,eq){const n=a.length,m=b.length; const d=[]; for(let i=0;i<=n;i++) d.push(new Uint16Array(m+1));
+  for(let i=n-1;i>=0;i--) for(let j=m-1;j>=0;j--) d[i][j]=eq(a[i],b[j])?d[i+1][j+1]+1:Math.max(d[i+1][j],d[i][j+1]);
+  const map=new Array(n).fill(-1); let i=0,j=0;
+  while(i<n&&j<m){ if(eq(a[i],b[j])&&d[i][j]===d[i+1][j+1]+1){map[i]=j;i++;j++;} else if(d[i+1][j]>=d[i][j+1]) i++; else j++; }
+  return map;}
+function twDetect(s){ if(HZRE.test(s)) return 'hz'; if(/[a-zA-Zü\u00e0-\u01dc]/.test(s)) return 'py'; return s.trim()?'none':''; }
+function toneOk(u,g,next){ if(g==null) return true; const t=u.t;
+  if(t===0) return true;                       // 경성: 표기 자유
+  if(g===t) return true;
+  if(u.h==='一') return [1,2,4].includes(g);
+  if(u.h==='不') return [2,4].includes(g);
+  if(t===2&&next&&next.t===3&&g===3) return true;  // 3성 변조 원래 성조
+  if(t===3&&next&&next.t===3&&g===2) return true;
+  return false; }
+// 채점: res[i] = ok | tone | bad | pend | na
+function twGrade(U,input,final){
+  const mode=twDetect(input); const P=TWS.punc;
+  const res=U.map(u=>(u.k==='p'&&!P)?'na':'pend');
+  const out={mode,res,ok:0,tot:0,extra:0,toned:false,toneErr:0,done:false,acc:0};
+  out.tot=res.filter(r=>r!=='na').length;
+  if(mode==='hz'){
+    const T=[]; U.forEach((u,i)=>{ if(res[i]==='na') return; [...u.h].forEach(c=>T.push({c:u.k==='p'?nP(c):c.toLowerCase(),u:i})); });
+    const I=[...input].filter(c=>HZRE.test(c)||/[A-Za-z0-9]/.test(c)||(P&&ISPUN(c))).map(c=>ISPUN(c)?nP(c):c.toLowerCase());
+    const map=lcsMap(T,I,(a,b)=>a.c===b);
+    let reach=-1; map.forEach((j,i)=>{if(j>=0) reach=i;}); reach=Math.max(reach,Math.min(I.length,T.length)-1); if(final) reach=T.length-1;
+    const st={}; T.forEach((t,i)=>{ if(i>reach) return; st[t.u]=(st[t.u]===false)?false:(map[i]>=0); });
+    Object.keys(st).forEach(i=>res[i]=st[i]?'ok':'bad');
+    const m=map.filter(j=>j>=0).length; out.extra=I.length-m;
+    out.ok=res.filter(r=>r==='ok').length; out.acc=Math.round(100*m/Math.max(T.length,I.length,1));
+    out.done=out.ok===out.tot&&out.extra===0;
+  } else if(mode==='py'){
+    const T=[]; U.forEach((u,i)=>{ if(res[i]==='na') return; if(u.k==='p'){T.push({c:nP(u.h),u:i,p:1});return;}
+      pyStream(u.py,false).forEach(x=>T.push({c:x.c,u:i})); });
+    const I=pyStream(input,P); out.toned=I.some(x=>x.t!=null);
+    const map=lcsMap(T,I,(a,b)=>a.c===b.c);
+    let reach=-1; map.forEach((j,i)=>{if(j>=0) reach=i;});
+    let lettersIn=I.length; reach=final?T.length-1:Math.max(reach,Math.min(lettersIn,T.length)-1);
+    const byU={}; T.forEach((t,i)=>{(byU[t.u]=byU[t.u]||[]).push(i);});
+    Object.keys(byU).forEach(ui=>{ const ix=byU[ui]; if(ix[0]>reach) return; const u=U[ui];
+      const all=ix.every(i=>map[i]>=0)&&ix.every((i,k)=>k===0||map[i]===map[ix[k-1]]+1);
+      if(!all){res[ui]='bad';return;}
+      if(u.k==='h'){ let g=null; ix.forEach(i=>{const x=I[map[i]]; if(x.t!=null) g=x.t;});
+        const nx=U.slice(+ui+1).find(v=>v.k==='h');
+        if(!toneOk(u,g,nx)){res[ui]='tone';out.toneErr++;return;} }
+      res[ui]='ok'; });
+    const m=map.filter(j=>j>=0).length; out.extra=I.length-m;
+    out.ok=res.filter(r=>r==='ok').length;
+    out.acc=Math.round(100*out.ok/Math.max(1,out.tot+Math.ceil(out.extra/3)));
+    out.done=out.ok===out.tot&&out.extra===0;
+  }
+  return out;
+}
+
+// ---- 목록/상태 ----
+let TWL=[], twi=0, twStartKey=null, twState=null, twShuf=null;
+function twBuild(){
+  const ow=document.getElementById('onlyWrong').checked;
+  let L=[]; SENT.forEach(x=>{ if(!sel.has(x.sec)) return; if(ow&&![...x.h].some(c=>WR[c])) return;
+    exs(x).forEach((ex,i)=>L.push({x,ex,i,key:x.h+'|'+i,n:[...ex.e].filter(c=>HZRE.test(c)).length})); });
+  if(TWS.len==='s') L=L.filter(o=>o.n<=8); else if(TWS.len==='m') L=L.filter(o=>o.n>8&&o.n<=13); else if(TWS.len==='l') L=L.filter(o=>o.n>13);
+  if(TWS.order==='mix') L=shuffle(L);
+  TWL=L; twi=0;
+  if(twStartKey){ const k=L.findIndex(o=>o.key===twStartKey); if(k>=0) twi=k; twStartKey=null; }
+}
+function startType(){ twBuild(); drawType(); }
+function twBar(){
+  const b=(g,v,l)=>`<button class="chip ${TWS[g]===v?'on':''}" data-tw="${g}" data-v="${v}">${l}</button>`;
+  const t=(g,l)=>`<button class="chip ${TWS[g]?'on':''}" data-twt="${g}">${l}</button>`;
+  return `<div class="twbar"><div class="twrow">${b('view','see','보고 쓰기')}${b('view','listen','듣고 쓰기')}<span class="twsep"></span>${t('hint','병음 힌트')}${t('ko','뜻')}${t('punc','문장부호 채점')}</div>
+  <div class="twrow">${b('order','seq','순서대로')}${b('order','mix','섞기')}<span class="twsep"></span>${b('len','all','길이 전체')}${b('len','s','짧은 ≤8자')}${b('len','m','중간 9~13')}${b('len','l','긴 14자+')}</div></div>`;
+}
+function twUnitHTML(U,res,reveal){
+  const listen=TWS.view==='listen'&&!reveal;
+  return U.map((u,i)=>{ const r=res?res[i]:'pend';
+    if(u.k==='p') return `<span class="tu p ${r}"><span class="tpy"> </span><span class="th">${esc(u.h)}</span></span>`;
+    const showPy=reveal||TWS.hint; const col=TC[u.t]||'#333';
+    const hz=listen?(r==='ok'||r==='tone'?esc(u.h):'＿'.repeat([...u.h].length)):esc(u.h);
+    return `<span class="tu ${r} ${u.k}" data-tu="${i}"><span class="tpy ${showPy?'':'hid'}" style="color:${col}">${esc(u.py)}</span><span class="th zs" ${reveal?`style="color:${col}"`:''}>${hz}</span></span>`;
+  }).join('');
+}
+function twStats(){
+  const S=m=>{const a=TWLOG.filter(r=>r.m===m); const r=a.slice(-20); if(!a.length) return null;
+    const avg=k=>Math.round(r.reduce((s,x)=>s+x[k],0)/r.length); return {n:a.length,acc:avg('a'),v:avg('v'),best:Math.max(...a.map(x=>x.v))};};
+  const box=(m,l,u)=>{const s=S(m); return `<div class="tws"><div class="twsl">${l}</div>${s?`<div><b>${s.acc}%</b><span>정확도</span></div><div><b>${s.v}</b><span>${u}/분</span></div><div><b>${s.best}</b><span>최고</span></div><div><b>${s.n}</b><span>문장</span></div>`:'<div class="twse">아직 기록 없음</div>'}</div>`;};
+  const done=TWL.filter(o=>TWDONE[o.key]).length;
+  return `<div class="card twstat"><div class="lbl">내 기록 <span class="kbd" style="margin:0">최근 20문장 평균 · 이 범위 완료 ${done}/${TWL.length}</span> <button class="chip sm" id="twclr">기록 지우기</button></div><div class="twsg">${box('hz','한자 입력','자')}${box('py','병음 입력','음절')}</div></div>`;
+}
+function drawType(){
+  const el=document.getElementById('p-type');
+  if(!TWL.length){el.innerHTML=twBar()+'<div class="card empty">선택한 범위·길이에 맞는 예문이 없어요.</div>'; twBindBar(el); return;}
+  twi=Math.max(0,Math.min(twi,TWL.length-1));
+  const o=TWL[twi], U=twUnits(o.ex); const sec=SECS.find(s=>s.id===o.x.sec);
+  twState={o,U,t0:0,hints:0,done:false,comp:false};
+  el.innerHTML=twBar()+`<div class="card twcard">
+   <div class="twtop"><span>${twi+1} / ${TWL.length}${TWDONE[o.key]?` <span class="okc">✓ ${TWDONE[o.key]}%</span>`:''}</span><span class="twsec">${o.x.sec} ${esc(sec?sec.title:'')} · <b class="zs">${esc(o.x.h)}</b> ${esc(o.x.m)}</span></div>
+   <div class="twtgt" id="twtgt">${twUnitHTML(U,null,false)}</div>
+   <div class="twko ${TWS.ko?'':'hide'}">${esc(o.ex.ek)}</div>
+   <div class="twinw"><input id="twin" lang="zh-CN" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="done" placeholder="한자 또는 병음으로 따라 쓰기"><button class="spk" id="twsay" title="듣기">🔊</button></div>
+   <div class="twlive" id="twlive"><span class="twmode">한자·병음 자동 인식</span><span>성조는 숫자(wo3)·기호(wǒ)·생략 모두 OK · ü는 v</span></div>
+   <div class="twbtns"><button class="chip" id="twprev">◀ 이전</button><button class="chip" id="twskip">건너뛰기 ▶</button><button class="btn" id="twgo">채점 (Enter)</button></div>
+   <div id="twres"></div>
+  </div>`+twStats();
+  twBindBar(el);
+  const inp=document.getElementById('twin');
+  inp.addEventListener('compositionstart',()=>{twState.comp=true; if(!twState.t0) twState.t0=performance.now();});
+  inp.addEventListener('compositionend',()=>{twState.comp=false; setTimeout(twLive,0);});
+  inp.addEventListener('input',e=>{ if(twState.done) return; if(!twState.t0&&inp.value) twState.t0=performance.now(); if(e.isComposing||twState.comp) return; twLive(); });
+  inp.addEventListener('keydown',e=>{ if(e.key!=='Enter') return; if(e.isComposing||e.keyCode===229||twState.comp) return; e.preventDefault(); if(twState.done) twNext(); else twSubmit(); });
+  document.getElementById('twgo').onclick=()=>{ if(twState.done) twNext(); else twSubmit(); };
+  document.getElementById('twsay').onclick=()=>speak(o.ex.e);
+  document.getElementById('twprev').onclick=()=>{twi=(twi-1+TWL.length)%TWL.length; drawType(); twFocus();};
+  document.getElementById('twskip').onclick=()=>{twNext();};
+  document.getElementById('twtgt').onclick=e=>{const t=e.target.closest('.tu[data-tu]'); if(!t||twState.done) return; const p=t.querySelector('.tpy'); if(p.classList.contains('hid')){p.classList.remove('hid'); twState.hints++;} };
+  document.getElementById('twclr').onclick=()=>{ if(!confirm('따라 쓰기 기록을 모두 지울까요?')) return; TWLOG=[]; TWDONE={}; twSave(); drawType(); };
+  if(TWS.view==='listen') setTimeout(()=>speak(o.ex.e),250);
+}
+function twFocus(){ const i=document.getElementById('twin'); if(i&&matchMedia('(hover:hover)').matches) i.focus({preventScroll:true}); }
+function twBindBar(el){
+  el.querySelectorAll('[data-tw]').forEach(b=>b.onclick=()=>{TWS[b.dataset.tw]=b.dataset.v; twSave(); if(b.dataset.tw==='view'){drawType();} else startType();});
+  el.querySelectorAll('[data-twt]').forEach(b=>b.onclick=()=>{TWS[b.dataset.twt]=!TWS[b.dataset.twt]; twSave(); if(b.dataset.twt==='punc') startTypeKeep(); else drawType();});
+}
+function startTypeKeep(){ const k=TWL[twi]&&TWL[twi].key; twStartKey=k; twBuild(); drawType(); }
+function twLive(){
+  const inp=document.getElementById('twin'); const v=inp.value; const lv=document.getElementById('twlive'); const S=twState;
+  if(!v.trim()){ document.getElementById('twtgt').innerHTML=twUnitHTML(S.U,null,false); lv.innerHTML='<span class="twmode">한자·병음 자동 인식</span><span>성조는 숫자(wo3)·기호(wǒ)·생략 모두 OK · ü는 v</span>'; return; }
+  const g=twGrade(S.U,v,false);
+  document.getElementById('twtgt').innerHTML=twUnitHTML(S.U,g.res,false);
+  const ml={hz:'한자 입력',py:'병음 입력',none:'숫자·기호만으로는 채점하지 않아요'}[g.mode]||'';
+  lv.innerHTML=`<span class="twmode ${g.mode}">${ml}</span>${g.mode==='hz'||g.mode==='py'?`<span>${g.ok}/${g.tot} 맞음${g.toneErr?` · 성조 ${g.toneErr}개 다름`:''}${g.extra?` · 남는 글자 ${g.extra}`:''}</span>`:''}`;
+  if(g.mode==='hz'&&g.done) twSubmit();
+}
+function twSubmit(){
+  const S=twState; if(S.done) return; const v=document.getElementById('twin').value;
+  const md=twDetect(v); if(md!=='hz'&&md!=='py'){ toast(md==='none'?'숫자·기호만으로는 채점하지 않아요. 한자나 병음으로 써 주세요':'먼저 따라 써 주세요'); return; }
+  const g=twGrade(S.U,v,true); S.done=true;
+  const sec=S.t0?(performance.now()-S.t0)/1000:0; const spd=sec>0.5?Math.round(g.ok/(sec/60)):0;
+  TWLOG.push({k:S.o.key,m:g.mode,a:g.acc,v:spd,s:Math.round(sec),h:S.hints,tn:g.toned?1:0,t:Date.now()});
+  TWDONE[S.o.key]=Math.max(TWDONE[S.o.key]||0,g.acc); twSave();
+  // 한자 입력에서 틀린 글자 → 오답 노트
+  let added=[]; if(g.mode==='hz'){ S.U.forEach((u,i)=>{ if(g.res[i]==='bad'&&u.k==='h') [...u.h].forEach(c=>{ if(BY[c]&&!added.includes(c)){wrong.add(c,'type');added.push(c);} }); }); if(added.length) saveWrong(); }
+  const inp=document.getElementById('twin'); inp.readOnly=true; inp.blur(); twFocusBtn();
+  document.getElementById('twtgt').innerHTML=twUnitHTML(S.U,g.res,true);
+  const pct=g.acc; const cls=pct===100?'g':pct>=70?'y':'r';
+  const wrongU=S.U.map((u,i)=>({u,r:g.res[i]})).filter(z=>z.r==='bad'||z.r==='tone');
+  document.getElementById('twlive').innerHTML='';
+  document.getElementById('twgo').textContent='다음 문장 (Enter)';
+  document.getElementById('twres').innerHTML=`<div class="explain twdone">
+    <div class="twscore"><div class="twbig ${cls}">${pct}%</div><div><div><b>${g.mode==='hz'?'한자':'병음'} 입력</b> · ${g.ok}/${g.tot} 맞음${g.extra?` · 남는 글자 ${g.extra}`:''}</div>
+      <div class="kbd" style="margin:2px 0 0">${Math.round(sec)}초 · ${spd}${g.mode==='hz'?'자':'음절'}/분${S.hints?` · 힌트 ${S.hints}번`:''}${g.mode==='py'?(g.toned?' · 성조 채점함':' · 성조 없이 입력(철자만 채점)'):''}</div></div></div>
+    ${wrongU.length?`<div class="twwrong">${wrongU.map(z=>`<span class="${z.r}"><b class="zs">${esc(z.u.h)}</b> <span style="color:${TC[z.u.t]||'#333'}">${esc(z.u.py)}</span>${z.r==='tone'?' <i>성조</i>':''}</span>`).join('')}</div>`:''}
+    ${added.length?`<div class="kbd" style="margin:6px 0 0">틀린 한자 ${added.map(c=>`<b class="zs">${c}</b>`).join(' ')} → 오답 노트에 담았어요</div>`:''}
+    <div class="twans"><button class="spk" data-say="${esc(S.o.ex.e)}">🔊</button><div><div class="zs twae">${esc(S.o.ex.e)}</div><div class="bpy">${sentPy(S.o.x,true,S.o.ex)}</div><div class="bek">${esc(S.o.ex.ek)}</div></div></div>
+    <div class="twbtns"><button class="chip" id="twagain">↺ 다시 쓰기</button></div></div>`;
+  document.getElementById('twagain').onclick=()=>{drawType(); twFocus();};
+  speak(S.o.ex.e);
+  saveTWBadge();
+}
+function twFocusBtn(){ const b=document.getElementById('twgo'); if(b) b.focus({preventScroll:true}); }
+function twNext(){ twi=(twi+1)%TWL.length; drawType(); twFocus(); }
+function saveTWBadge(){}
+function openTypeAt(key){ twStartKey=key; const t=document.querySelector('.tab[data-t="type"]'); if(t){ t.click(); window.scrollTo(0,0);} setTimeout(twFocus,50); }
+
+function refresh(){if(tab==='book'){drawBook();return;} if(tab==='type'){startType();return;} if(tab==='quiz')startQuiz(); else if(tab==='cards')startCards(); else if(tab==='rads') drawRads(); else if(tab==='sent') startSent(); else drawNote();}
 renderChips(); saveWrong(); refresh();
 </script>
 </body>
